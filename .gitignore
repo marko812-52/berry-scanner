@@ -36,3 +36,5 @@ models/*
 !models/*.onnx
 !models/*.json
 !models/README.md
+# Локальні налаштування редактора
+.claude/
